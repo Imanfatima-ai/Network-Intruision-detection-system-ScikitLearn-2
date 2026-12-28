@@ -14,7 +14,7 @@ import streamlit as st
 PROJECT_ROOT = Path(__file__).resolve().parent
 
 DATA_DIR = PROJECT_ROOT / "data" / "processed"
-MODELS_DIR = PROJECT_ROOT / "models"
+MODELS_DIR = PROJECT_ROOT 
 REPORTS_DIR = PROJECT_ROOT 
 
 MODEL_PATH = MODELS_DIR / "final_random_forest_pipeline.joblib"
