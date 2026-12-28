@@ -1,0 +1,45 @@
+
+NETWORK INTRUSION ML PIPELINE
+EXPERIMENT: TARGETED XSS OVERSAMPLING
+
+Objective:
+Investigate whether oversampling the Web Attack XSS
+class improves multiclass classification performance.
+
+Training data:
+52,168 records
+15 target classes
+
+Original class counts:
+Web Attack Brute Force: 1,176
+Web Attack XSS: 522
+
+Method:
+3-fold Stratified Cross-Validation.
+
+Two approaches compared:
+1. Original tuned Random Forest.
+2. Tuned Random Forest with targeted XSS RandomOverSampler.
+
+Results:
+
+Original Random Forest:
+Accuracy: 98.37%
+Macro F1: 90.97%
+Weighted F1: 98.40%
+
+Random Forest + XSS Oversampling:
+Accuracy: 98.34%
+Macro F1: 90.94%
+Weighted F1: 98.38%
+
+Conclusion:
+Targeted random oversampling did not improve performance.
+The original Random Forest remains the preferred model.
+
+The final saved model was not modified.
+The held-out test dataset was not used in this experiment.
+
+Future investigation:
+Explore class-specific prediction errors and feature
+interactions without repeatedly tuning against the test set.

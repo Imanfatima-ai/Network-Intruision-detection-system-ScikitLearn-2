@@ -1,0 +1,7 @@
+Parameter,Best Value
+classifier__n_estimators,150
+classifier__min_samples_split,2
+classifier__min_samples_leaf,4
+classifier__max_features,0.5
+classifier__max_depth,None
+classifier__class_weight,balanced_subsample
