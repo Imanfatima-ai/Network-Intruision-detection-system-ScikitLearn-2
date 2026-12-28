@@ -1,0 +1,6 @@
+Predicted_Class,Average_Probability,Minimum_Probability,Maximum_Probability
+Benign,0.9910629331929973,0.9910629331929973,0.9910629331929973
+DDoS,1.0,1.0,1.0
+DoS Hulk,1.0,1.0,1.0
+DoS Slowhttptest,1.0,1.0,1.0
+FTP-Patator,0.9955555555555554,0.9933333333333333,1.0
