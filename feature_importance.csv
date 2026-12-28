@@ -1,0 +1,80 @@
+Feature,Importance
+numerical__Init Bwd Win Bytes,0.09697870302231001
+numerical__Fwd Packet Length Max,0.06032576613752769
+numerical__Fwd Seg Size Min,0.051190455957833746
+numerical__Bwd Packet Length Max,0.04222172694527511
+numerical__Bwd Packets/s,0.0385358105776055
+numerical__Flow IAT Mean,0.03792177809407038
+numerical__Init Fwd Win Bytes,0.03432869213571174
+numerical__Fwd Packet Length Std,0.028809597000939383
+numerical__Bwd Packets Length Total,0.028797805289505967
+numerical__Active Min,0.026504360610378634
+numerical__Avg Bwd Segment Size,0.026374775494578423
+numerical__Subflow Bwd Bytes,0.02497180428479491
+numerical__Bwd Packet Length Mean,0.022305954553527726
+numerical__Fwd Act Data Packets,0.020679968099824076
+numerical__Flow Bytes/s,0.020260677535636887
+numerical__Bwd IAT Min,0.01856300710650841
+numerical__Avg Packet Size,0.018364598452294045
+numerical__Fwd IAT Std,0.017056520340359628
+numerical__Flow IAT Std,0.01701784199244901
+numerical__Flow IAT Min,0.01604851139069698
+numerical__Avg Fwd Segment Size,0.015323907934481355
+numerical__Subflow Bwd Packets,0.015009859604266037
+numerical__Fwd IAT Min,0.014805758534186421
+numerical__Fwd IAT Mean,0.01470775781208622
+numerical__Bwd Header Length,0.014529353554665357
+numerical__Total Backward Packets,0.01393484901646698
+numerical__Bwd Packet Length Std,0.013886797941593108
+numerical__Flow Duration,0.013779829500429275
+numerical__Fwd Packet Length Mean,0.013742653678898134
+numerical__Flow Packets/s,0.012558946039253822
+numerical__Packet Length Std,0.0122940327698363
+numerical__Fwd Packets/s,0.012276878694723364
+numerical__Packet Length Mean,0.012164917045369004
+numerical__Packet Length Max,0.011676516533888098
+numerical__Subflow Fwd Bytes,0.011663531291592973
+numerical__Fwd Packets Length Total,0.011286909503471526
+numerical__Idle Min,0.011237254887435771
+numerical__Packet Length Variance,0.010992092385441651
+numerical__Active Mean,0.010881160989566006
+numerical__Fwd Header Length,0.010639899610538354
+numerical__Fwd IAT Total,0.008853093026756983
+numerical__Fwd IAT Max,0.008459280668354614
+numerical__Flow IAT Max,0.008251805540247098
+numerical__Bwd IAT Mean,0.007579224458216152
+numerical__Bwd IAT Total,0.00635849118830817
+numerical__PSH Flag Count,0.006179761433386506
+numerical__Packet Length Min,0.0053069431745635855
+numerical__Bwd IAT Max,0.004915302404022818
+numerical__Idle Mean,0.004599678715618307
+numerical__Total Fwd Packets,0.0042143260241576325
+numerical__Subflow Fwd Packets,0.0037719550363345304
+numerical__Bwd IAT Std,0.0034824101714799748
+numerical__Fwd PSH Flags,0.0033130587993023884
+numerical__Bwd Packet Length Min,0.003239099345990412
+numerical__ACK Flag Count,0.003232086020471002
+numerical__URG Flag Count,0.0030345608441018374
+numerical__SYN Flag Count,0.002951246142256021
+numerical__Active Max,0.0017693007574638175
+numerical__Down/Up Ratio,0.0015202098536940428
+numerical__Idle Max,0.0014199622045666328
+numerical__Fwd Packet Length Min,0.0012268116683638
+categorical__Protocol_17,0.0008545024034290675
+numerical__FIN Flag Count,0.00040141955791635664
+categorical__Protocol_6,0.000348999369664348
+numerical__Idle Std,3.9954944808252045e-05
+numerical__Active Std,1.9761883244940368e-05
+categorical__Protocol_0,5.49201326277464e-06
+numerical__RST Flag Count,0.0
+numerical__Bwd URG Flags,0.0
+numerical__Fwd URG Flags,0.0
+numerical__Bwd PSH Flags,0.0
+numerical__Bwd Avg Bulk Rate,0.0
+numerical__Fwd Avg Bulk Rate,0.0
+numerical__Bwd Avg Bytes/Bulk,0.0
+numerical__Bwd Avg Packets/Bulk,0.0
+numerical__Fwd Avg Packets/Bulk,0.0
+numerical__CWE Flag Count,0.0
+numerical__ECE Flag Count,0.0
+numerical__Fwd Avg Bytes/Bulk,0.0

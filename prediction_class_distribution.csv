@@ -1,0 +1,6 @@
+Predicted_Class,Record_Count,Percentage
+DDoS,3,30.0
+FTP-Patator,3,30.0
+DoS Hulk,2,20.0
+DoS Slowhttptest,1,10.0
+Benign,1,10.0

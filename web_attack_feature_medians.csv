@@ -1,0 +1,77 @@
+,Web Attack � Brute Force,Web Attack � XSS
+Flow Duration,5565074.5,5374475.0
+Total Fwd Packets,3.0,3.0
+Total Backward Packets,1.0,1.0
+Fwd Packets Length Total,0.0,0.0
+Bwd Packets Length Total,0.0,0.0
+Fwd Packet Length Max,0.0,0.0
+Fwd Packet Length Min,0.0,0.0
+Fwd Packet Length Mean,0.0,0.0
+Fwd Packet Length Std,0.0,0.0
+Bwd Packet Length Max,0.0,0.0
+Bwd Packet Length Min,0.0,0.0
+Bwd Packet Length Mean,0.0,0.0
+Bwd Packet Length Std,0.0,0.0
+Flow Bytes/s,0.0,0.0
+Flow Packets/s,0.737107214,0.7466337645000001
+Flow IAT Mean,1808873.0,1785793.0
+Flow IAT Std,3132323.25,3091917.875
+Flow IAT Max,5425805.0,5355810.0
+Flow IAT Min,122.0,125.0
+Fwd IAT Total,5507473.0,5371584.0
+Fwd IAT Mean,2713309.5,2678689.5
+Fwd IAT Std,3835970.125,3786491.375
+Fwd IAT Max,5425805.0,5355810.0
+Fwd IAT Min,864.0,873.0
+Bwd IAT Total,0.0,0.0
+Bwd IAT Mean,0.0,0.0
+Bwd IAT Std,0.0,0.0
+Bwd IAT Max,0.0,0.0
+Bwd IAT Min,0.0,0.0
+Fwd PSH Flags,0.0,0.0
+Bwd PSH Flags,0.0,0.0
+Fwd URG Flags,0.0,0.0
+Bwd URG Flags,0.0,0.0
+Fwd Header Length,104.0,104.0
+Bwd Header Length,40.0,40.0
+Fwd Packets/s,0.5458447635173798,0.5599753260612488
+Bwd Packets/s,0.18427679687738419,0.18622422963380814
+Packet Length Min,0.0,0.0
+Packet Length Max,0.0,0.0
+Packet Length Mean,0.0,0.0
+Packet Length Std,0.0,0.0
+Packet Length Variance,0.0,0.0
+FIN Flag Count,0.0,0.0
+SYN Flag Count,0.0,0.0
+RST Flag Count,0.0,0.0
+PSH Flag Count,1.0,1.0
+ACK Flag Count,0.0,0.0
+URG Flag Count,0.0,0.0
+CWE Flag Count,0.0,0.0
+ECE Flag Count,0.0,0.0
+Down/Up Ratio,0.0,0.0
+Avg Packet Size,0.0,0.0
+Avg Fwd Segment Size,0.0,0.0
+Avg Bwd Segment Size,0.0,0.0
+Fwd Avg Bytes/Bulk,0.0,0.0
+Fwd Avg Packets/Bulk,0.0,0.0
+Fwd Avg Bulk Rate,0.0,0.0
+Bwd Avg Bytes/Bulk,0.0,0.0
+Bwd Avg Packets/Bulk,0.0,0.0
+Bwd Avg Bulk Rate,0.0,0.0
+Subflow Fwd Packets,3.0,3.0
+Subflow Fwd Bytes,0.0,0.0
+Subflow Bwd Packets,1.0,1.0
+Subflow Bwd Bytes,0.0,0.0
+Init Fwd Win Bytes,29200.0,29200.0
+Init Bwd Win Bytes,28960.0,28960.0
+Fwd Act Data Packets,0.0,0.0
+Fwd Seg Size Min,32.0,32.0
+Active Mean,0.0,0.0
+Active Std,0.0,0.0
+Active Max,0.0,0.0
+Active Min,0.0,0.0
+Idle Mean,0.0,0.0
+Idle Std,0.0,0.0
+Idle Max,0.0,0.0
+Idle Min,0.0,0.0
